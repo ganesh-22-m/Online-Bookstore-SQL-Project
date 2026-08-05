@@ -163,8 +163,6 @@ This project is suitable for portfolios targeting roles such as:
 ## 👨‍💻 Author
 
 **Ganesh Mahajan**
-
-- Bachelor of Engineering (Computer Science)
   
 - Aspiring Technical Business Analyst
 
