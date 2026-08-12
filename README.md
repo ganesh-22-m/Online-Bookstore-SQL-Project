@@ -164,7 +164,7 @@ This project is suitable for portfolios targeting roles such as:
 
 **Ganesh Mahajan**
   
-- Aspiring Technical Business Analyst
+- Technical Business Analyst
 
 ---
 
